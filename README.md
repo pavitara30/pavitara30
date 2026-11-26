@@ -1,6 +1,6 @@
 ## Pavitara S
 
-Software Development Engineer at Renault Group, Chennai. Final-year B.E. Computer Science student at LICET (Anna University).
+Software Development Engineer Intern at Renault Group, Chennai. Final-year B.E. Computer Science student at LICET (Anna University).
 
 I work on mobile apps in Flutter, and I've also built projects in data processing, machine learning and smart contracts.
 
